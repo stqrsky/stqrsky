@@ -1,4 +1,4 @@
-![Design and Development](https://github.com/stqrsky/stqrsky/blob/main/github-profile-banner-to-gif.gif)
+![Starsky, AI Engineer & Builder, with the animated star-brain neural map](https://github.com/stqrsky/stqrsky/blob/main/github-profile-banner-galaxy.gif)
 
 # Hi, I'm Starsky 👋
 
