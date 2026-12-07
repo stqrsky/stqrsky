@@ -1,50 +1,66 @@
 ![Design and Development](https://github.com/stqrsky/stqrsky/blob/main/github-profile-banner-to-gif.gif)
 
-Hi 👋 My name is Starsky
-========================
+# Hi, I'm Starsky 👋
 
-Software Developer
-------------------
-AI Engineer & Builder, based in Hamburg. I turn ideas into production-ready LLM agents and automation systems, from first prototype to running product. I move fast: try it, stress-test it from every side, rethink it. I do my best work alongside great people, building things together that create real value.
+### AI Engineer & Builder
 
-* 🌍  I'm based in Hamburg, Germany
-* 🧠  💻-> 🅰️👁️Dev & ⇀ 𝙇𝙞𝙛𝙚-𝙡𝙤𝙣𝙜 𝙡𝙚𝙖𝙧𝙣𝙚𝙧
-* ⚡  My hobby is calisthenics and after training I enjoy my coffee as a reward.
+I build LLM agents and automation systems and take them from the first prototype to something that runs every day. Most of my time goes into agentic engineering with Claude Code and into LLM features for web apps, together with the guardrails they need once actual users show up.
 
-### Skills
+Before I moved into AI, I worked as a software developer on B2B e-commerce systems, including ERP, CRM and PIM integrations, and spent a good while on iOS development with Swift. So I don't stop at the model call. I care just as much about the data it touches and what happens when it fails.
 
-<p align="left">
-<a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" width="36" height="36" alt="Swift" /></a>
-<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="Javascript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" width="36" height="36" alt="Vue" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a>
-<a href="https://www.heroku.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/heroku-colored.svg" width="36" height="36" alt="Heroku" /></a>
-<a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" height="36" alt="Lavarel" /></a>
-<a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
-<a href="https://www.adobe.com/uk/products/aftereffects.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aftereffects-colored.svg" width="36" height="36" alt="After Effects" /></a>
-<a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a>
+I move fast: try it, stress-test it from every side, rethink it. I do my best work alongside great people, building things together that make someone's work easier.
+
+- 🔭 Building Goku, my personal voice agent on Claude Code. It keeps its memory in my Obsidian vault, and I can talk to it from my iPhone.
+- 📈 Running Meta ad campaigns and building the n8n + LLM lead qualification behind them
+- 🧠 Started in web and iOS development, now focused on AI engineering, still learning every week
+- 🌍 I'm based in Hamburg, Germany
+- ⚡ My hobby is calisthenics, and after training I enjoy my coffee as a reward
+
+### What I work on
+
+- Agentic engineering with Claude Code: subagents and parallel sessions in separate git worktrees, Agent Skills for anything I do twice, MCP servers for tools and data, and hooks as guardrails
+- Context engineering: agents that remember across sessions (my own setup runs on an Obsidian knowledge base) and load only the context a task needs
+- LLM features with the Claude API and tool use. Tools are read-only by default, a person confirms anything that writes data, and personal data stays out of the prompt.
+- RAG with chunking, embeddings and vector search in Qdrant, plus checks that answers stay grounded in the source
+- Automation in n8n: pipelines with LLM steps, retries and score-based routing, triggered by signed webhooks from my Laravel apps
+- Local and open models with Ollama and LM Studio, and routing Claude Code to other models when cost or privacy matter
+
+### Selected projects
+
+- [Training Camp](https://github.com/stqrsky/trainingcamp): Laravel 13 app where combat sports coaches manage teams, sparring sessions and tasks. The built-in assistant runs on Claude via the Anthropic PHP SDK, reads the active team through read-only tools and turns meeting notes into task drafts that the coach confirms. Team activity goes to n8n as signed webhooks, and the PHPUnit suite runs in GitHub Actions.
+- [Portfolio](https://portfolio.starsky-m.workers.dev): React and TypeScript on Cloudflare Workers with D1, plus a Laravel admin. It looks like a macOS desktop on large screens and like an iOS home screen on phones. The "Ask Starsky" chat answers only from the site's own content, runs on Workers AI, has rate limits per IP and stores no conversations.
+
+### Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_API-1c1917?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude API" />
+  <img src="https://img.shields.io/badge/Claude_Code-1c1917?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/MCP-1c1917?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/n8n-1c1917?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" />
+  <img src="https://img.shields.io/badge/Ollama-1c1917?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/LM_Studio-1c1917?style=for-the-badge&logo=lmstudio&logoColor=white" alt="LM Studio" />
+  <img src="https://img.shields.io/badge/Hugging_Face-1c1917?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Qdrant-1c1917?style=for-the-badge&logo=qdrant&logoColor=DC244C" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Workers_AI-1c1917?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare Workers AI" />
 </p>
 
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,react,vue,swift,html,css,sass,tailwind,bootstrap,nodejs&perline=13" alt="PHP, Laravel, TypeScript, JavaScript, React, Vue, Swift, HTML, CSS, Sass, Tailwind CSS, Bootstrap, Node.js" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,cloudflare,workers,docker,linux,git,githubactions,cypress,ps,ae,pr&perline=13" alt="MySQL, PostgreSQL, SQLite, Cloudflare, Cloudflare Workers, Docker, Linux, Git, GitHub Actions, Cypress, Photoshop, After Effects, Premiere Pro" />
+</p>
 
-### Socials
+### Connect
 
-<p align="left"> <a href="https://www.github.com/stqrsky" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/starsky-menchate/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a></p>
+<p>
+  <a href="https://www.linkedin.com/in/starsky-menchate/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://portfolio.starsky-m.workers.dev"><img src="https://img.shields.io/badge/Portfolio-1c1917?style=for-the-badge" alt="Portfolio" /></a>
+</p>
 
-### Badges
+### GitHub stats
 
-<b>My GitHub Stats</b>
+![stqrsky's GitHub stats](https://github-readme-stats-psi-ruby-56.vercel.app/api?username=stqrsky&show_icons=true&hide=issues,contribs&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&hide_rank=true&cache_seconds=86400)
 
-![stqrsky's GitHub stats](https://github-readme-stats-psi-ruby-56.vercel.app/api?username=stqrsky&show_icons=true&hide=issues,contribs&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&cache_seconds=86400)
+### Support me
 
-### Support Me
-
-<a href="https://www.buymeacoffee.com/starsky"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-green.png" width="200" /></a>
+<a href="https://www.buymeacoffee.com/starsky"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-green.png" width="200" alt="Buy me a coffee" /></a>
